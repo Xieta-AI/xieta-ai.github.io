@@ -135,11 +135,13 @@ section {
     align-items: center;
 }
 
-.logo-img {
-    height: 40px;
+.logo-img,
+.nav-logo img {
+    height: 44px;
     width: auto;
     object-fit: contain;
-    filter: grayscale(0%) !important;
+    border-radius: 8px;
+    filter: none !important;
 }
 
 .nav-menu {

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Launched on December 1, 2026, AskTranslator PRO brings better accuracy, enhanced formatting, overwriting handling, bad scan support, 50-page PDF limits, and better volume discounts.">
+    <meta name="keywords" content="AskTranslator PRO, December 1 2026 launch, Punjabi legal translation, Hindi legal translation, PDF to Word OCR, overwriting handling, bad scan support, 50 page PDF, legal tech, Xieta AI">
+    <meta name="author" content="Xieta AI">
+    <title>Introducing AskTranslator PRO - Xieta AI</title>
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+        .navbar-scrolled {
+            background: rgba(255,255,255,0.98) !important;
+            box-shadow: 0 12px 48px rgba(0,0,0,0.12) !important;
+        }
+
+        .article-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 3rem 2rem 4rem;
+        }
+
+        .article-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .article-back:hover {
+            color: #764ba2;
+            transform: translateX(-4px);
+        }
+
+        .article-body h2 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #2D3748;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .article-body p {
+            color: #4A5568;
+            line-height: 1.8;
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .article-body strong {
+            color: #2D3748;
+        }
+
+        .pro-feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .pro-feature-card {
+            background: white;
+            padding: 1.75rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+            border: 1px solid #E2E8F0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .pro-feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(102,126,234,0.12);
+        }
+
+        .pro-feature-icon {
+            font-size: 1.75rem;
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .pro-feature-card h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1a237e;
+            margin-bottom: 0.5rem;
+        }
+
+        .pro-feature-card p {
+            font-size: 0.98rem;
+            line-height: 1.65;
+            color: #4A5568;
+            margin-bottom: 0;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 1.25rem;
+            margin: 2rem 0;
+        }
+
+        .impact-card {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            padding: 1.75rem 1.25rem;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .impact-card .impact-icon {
+            font-size: 2rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .impact-card .impact-label {
+            font-size: 0.9rem;
+            color: #3949ab;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+        }
+
+        .impact-card .impact-value {
+            font-size: 0.98rem;
+            color: #1a237e;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .callout-block {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 1.75rem 2rem;
+            border-radius: 0 16px 16px 0;
+            margin: 2rem 0;
+        }
+
+        .callout-block p {
+            color: #4A5568;
+            line-height: 1.75;
+            margin-bottom: 0;
+        }
+
+        .article-cta {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 50%, #90caf9 100%);
+            border-radius: 24px;
+        }
+
+        .article-cta h3 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #1a237e;
+            margin-bottom: 0.75rem;
+        }
+
+        .article-cta p {
+            color: #3949ab;
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 16px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 24px rgba(102,126,234,0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 32px rgba(102,126,234,0.4);
+        }
+
+        @media (max-width: 640px) {
+            .article-container {
+                padding: 2rem 1rem 3rem;
+            }
+            .pro-feature-grid {
+                grid-template-columns: 1fr;
+            }
+            .impact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" style="background:rgba(255,255,255,0.95);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.2);box-shadow:0 8px 32px rgba(0,0,0,0.08);position:fixed;top:0;left:0;right:0;z-index:1000;transition:all 0.3s ease;">
+        <div class="nav-container" style="max-width:1200px;margin:0 auto;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:80px;">
+            <div class="nav-logo">
+                <a href="home.html" style="text-decoration:none;display:flex;align-items:center;gap:0.5rem;">
+                    <img src="assets/logo2.png" alt="Xieta AI Logo" style="height:44px;width:auto;border-radius:8px;opacity:1 !important;" />
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu" style="display:flex;align-items:center;gap:3rem;">
+                <a href="home.html" class="nav-link" style="color:#4A5568;font-weight:500;text-decoration:none;transition:all 0.3s ease;position:relative;" onmouseover="this.style.color='#667eea'" onmouseout="this.style.color='#4A5568'">Home</a>
+                <a href="products.html" class="nav-link" style="color:#4A5568;font-weight:500;text-decoration:none;transition:all 0.3s ease;position:relative;" onmouseover="this.style.color='#667eea'" onmouseout="this.style.color='#4A5568'">Products</a>
+                <a href="about.html" class="nav-link" style="color:#4A5568;font-weight:500;text-decoration:none;transition:all 0.3s ease;position:relative;" onmouseover="this.style.color='#667eea'" onmouseout="this.style.color='#4A5568'">Vision</a>
+                <a href="team.html" class="nav-link" style="color:#4A5568;font-weight:500;text-decoration:none;transition:all 0.3s ease;position:relative;" onmouseover="this.style.color='#667eea'" onmouseout="this.style.color='#4A5568'">Team</a>
+                <a href="blog.html" class="nav-link" style="color:#4A5568;font-weight:500;text-decoration:none;transition:all 0.3s ease;position:relative;" onmouseover="this.style.color='#667eea'" onmouseout="this.style.color='#4A5568'">Blog</a>
+                <a href="contact.html" class="nav-link" style="color:#4A5568;font-weight:500;text-decoration:none;transition:all 0.3s ease;position:relative;" onmouseover="this.style.color='#667eea'" onmouseout="this.style.color='#4A5568'">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle" style="display:none;flex-direction:column;gap:4px;cursor:pointer;">
+                <span class="bar" style="width:24px;height:3px;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);border-radius:2px;transition:all 0.3s ease;"></span>
+                <span class="bar" style="width:24px;height:3px;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);border-radius:2px;transition:all 0.3s ease;"></span>
+                <span class="bar" style="width:24px;height:3px;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);border-radius:2px;transition:all 0.3s ease;"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Header -->
+    <section style="background:linear-gradient(135deg,#e3f2fd 0%,#bbdefb 50%,#90caf9 100%);padding-top:80px;padding-bottom:2rem;">
+        <div class="section-container">
+            <div style="text-align:center;">
+                <div style="display:inline-flex;align-items:center;gap:0.5rem;background:rgba(26,35,126,0.1);backdrop-filter:blur(10px);border:1px solid rgba(26,35,126,0.2);border-radius:50px;padding:0.75rem 1.5rem;margin-bottom:2rem;font-size:0.95rem;font-weight:500;color:#1a237e;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"/></svg>
+                    Product Launch
+                </div>
+                <h1 style="font-size:clamp(2rem,5vw,3rem);font-weight:700;margin-bottom:1rem;color:#1a237e;max-width:850px;margin-left:auto;margin-right:auto;line-height:1.3;">Introducing AskTranslator PRO: Built for the Realities of Legal Documents</h1>
+                <p style="font-size:clamp(1.1rem,2.5vw,1.3rem);font-weight:500;color:#3949ab;max-width:720px;margin:0 auto 1rem;line-height:1.5;">Launched on December 1, 2026, AskTranslator PRO brings major upgrades in accuracy, formatting, noisy scan handling, page limits, and volume pricing — and advocates are already loving the difference.</p>
+                <span style="color:#5c6bc0;font-size:0.95rem;">December 1, 2026</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <section style="background:linear-gradient(135deg,#ffffff 0%,#f8f9fa 100%);">
+        <div class="article-container">
+            <a href="blog.html" class="article-back">← Back to Blog</a>
+
+            <div class="article-body">
+                <h2>Why We Built AskTranslator PRO</h2>
+                <p>When we first launched AskTranslator, our goal was simple: give advocates and legal professionals a fast, reliable way to translate Punjabi and Hindi legal records into clean English Word files without waiting on a typist's schedule.</p>
+                <p>Since then, <strong>hundreds of advocates</strong> have made AskTranslator a regular part of their practice, with <strong>10,000+ pages already processed</strong> across FIRs, challans, revenue records, deeds, affidavits, government letters, and court orders.</p>
+                <p>Working closely with real court files taught us a lot. Legal PDFs are rarely neat, digitally born documents. They arrive as faded photocopies, skewed scans, pages covered in stamps and handwritten corrections, dense tables, and thick multi-page annexures. On <strong>December 1, 2026</strong>, we launched <strong>AskTranslator PRO</strong> on <a href="https://www.asktranslator.com" target="_blank" rel="noopener noreferrer" style="color:#667eea;font-weight:600;text-decoration:underline;">asktranslator.com</a> to tackle those exact realities head-on.</p>
+
+                <h2>What's New in AskTranslator PRO</h2>
+                <p>We spent months refining our translation and OCR pipelines behind the scenes. Here is what changed with the PRO upgrade:</p>
+
+                <div class="pro-feature-grid">
+                    <div class="pro-feature-card">
+                        <span class="pro-feature-icon" style="color:#0e7490;" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                        </span>
+                        <h3>Better Accuracy</h3>
+                        <p>Delivers higher precision and more reliable results across complex legal and government documents, including dense vernacular terminology.</p>
+                    </div>
+
+                    <div class="pro-feature-card">
+                        <span class="pro-feature-icon" style="color:#0e7490;" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                        </span>
+                        <h3>Enhanced Formatting</h3>
+                        <p>Preserves original layouts, tables, and visual structure in editable MS Word (<code>.docx</code>) files with minimal manual cleanup.</p>
+                    </div>
+
+                    <div class="pro-feature-card">
+                        <span class="pro-feature-icon" style="color:#0e7490;" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                        </span>
+                        <h3>Overwriting Handling</h3>
+                        <p>Effectively detects, ignores, and processes overwritten, corrected, or amended text without disrupting the flow of the output.</p>
+                    </div>
+
+                    <div class="pro-feature-card">
+                        <span class="pro-feature-icon" style="color:#0e7490;" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12"/></svg>
+                        </span>
+                        <h3>Bad Scan Support</h3>
+                        <p>Enhanced recognition capable of reading low-resolution, faded, skewed, or noisy scans — including stamps, signatures, and handwritten notes.</p>
+                    </div>
+
+                    <div class="pro-feature-card">
+                        <span class="pro-feature-icon" style="color:#0e7490;" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                        </span>
+                        <h3>Increased Page Limits</h3>
+                        <p>Expanded capacity to process larger multi-page files and complex PDFs seamlessly — now supporting up to <strong>50 pages</strong> and <strong>50 MB per PDF</strong>.</p>
+                    </div>
+
+                    <div class="pro-feature-card">
+                        <span class="pro-feature-icon" style="color:#0e7490;" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                        </span>
+                        <h3>Better Discounts</h3>
+                        <p>Bigger the file, better the discount — paired with translation from <strong>₹18.75/page</strong>, PDF to Word OCR at <strong>₹10/page</strong>, and <strong>₹200 free credit</strong> on sign-up.</p>
+                    </div>
+                </div>
+
+                <h2>Designed for Everyday Legal Practice</h2>
+                <p>AskTranslator PRO supports bi-directional <strong>Punjabi ⇄ English</strong> and <strong>Hindi ⇄ English</strong> legal translation, as well as same-language <strong>Scanned PDF to editable Word (<code>.docx</code>)</strong> conversion. Documents are typically ready in <strong>1–8 minutes</strong>, 24 hours a day, with a free instant quote shown upfront before you pay.</p>
+                <p>Confidentiality remains built into the workflow. With <strong>Private Mode</strong>, uploaded documents are automatically deleted from our servers after <strong>72 hours</strong>.</p>
+
+                <div class="impact-grid">
+                    <div class="impact-card">
+                        <div class="impact-icon" style="color:#1a237e;" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                        </div>
+                        <div class="impact-label">Scale</div>
+                        <div class="impact-value">10,000+ pages processed</div>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-icon" style="color:#1a237e;" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                        </div>
+                        <div class="impact-label">File Capacity</div>
+                        <div class="impact-value">Up to 50 pages / 50 MB per PDF</div>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-icon" style="color:#1a237e;" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                        </div>
+                        <div class="impact-label">Pricing</div>
+                        <div class="impact-value">From ₹18.75/page · OCR ₹10/page</div>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-icon" style="color:#1a237e;" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        </div>
+                        <div class="impact-label">Private Mode</div>
+                        <div class="impact-value">72-hour auto-delete</div>
+                    </div>
+                </div>
+
+                <h2>Early Reception from Users</h2>
+                <p>The response since December 1 has been clear and encouraging. Regular users and advocates have been quick to notice the practical difference in day-to-day filings — especially on real-world scans that previously needed heavy manual retyping or post-translation cleanup.</p>
+                <p>Faded photocopies, overwritten dates or corrections, and multi-column tables now come out significantly cleaner in Word, and higher page limits mean longer case annexures can be handled in a single upload with better volume pricing. For practitioners preparing urgent petitions late at night, reducing manual cleanup matters just as much as translation speed.</p>
+
+                <h2>What's Coming Next</h2>
+                <div class="callout-block">
+                    <p><strong>Coming Soon: Support for PDFs up to 100 pages</strong>, along with even more features on the way. We're continuing to invest in the real edge cases advocates run into every day.</p>
+                </div>
+                <p>If you haven't tried the upgraded PRO experience yet, you can upload a PDF, inspect your free instant quote, and see the formatting and accuracy improvements for yourself.</p>
+
+                <div class="article-cta">
+                    <h3>Try AskTranslator PRO Today</h3>
+                    <p>₹200 free credit on sign-up · Free instant quote before you pay.</p>
+                    <a href="https://www.asktranslator.com" target="_blank" rel="noopener noreferrer" class="cta-button">
+                        Visit AskTranslator PRO
+                    </a>
+                    <p style="margin-top:1.25rem;margin-bottom:0;font-size:0.98rem;">
+                        <a href="https://www.asktranslator.com/#sample" target="_blank" rel="noopener noreferrer" style="color:#1a237e;font-weight:600;text-decoration:underline;">Or inspect a real scanned Punjabi → English Word sample</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer-container"></div>
+
+    <script src="scripts/common.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/interactions.js"></script>
+</body>
+</html>
